@@ -1,0 +1,171 @@
+.header{
+    height: 150vh;
+}
+.part1{
+    background-color: #1e1e1f;
+    border-radius: 15px;
+    font-family: "PT Serif", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+.section1{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.section1 img{
+    width: 60%;
+    height: 700%;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    border: 2px solid white;
+}
+.section1 h1{
+    color: white;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+.section1 p{
+    background-color: gray;
+    border-radius: 8px;
+    color: white;
+    font-size: 15px;
+   
+}
+.section2{
+    width: 100%;
+    height: 350px;
+}
+.list{
+    margin-bottom: 50px;
+    margin-top: 50px;
+}
+
+.list i{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: #0e0e0e;
+    color: rgb(204, 181, 52);
+    font-size: 20px;
+}
+.list a{
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+.list li{
+    margin-bottom: 10px;
+}
+.list p{
+    color: white;
+    font-size: 15px;
+}
+.link{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.link i{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #0e0e0e;
+    color: #1e1e1f;
+    margin-inline: 5px;
+}
+.link a{
+    text-decoration: none;
+}
+.link i:hover{
+    background-color: gray;
+    color: blue;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+.part2{
+    background-color: #1e1e1f;
+    border-radius: 15px;
+    font-family: "PT Serif", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+.section-about a{
+    margin-inline: 15px;
+    font-size: 14px;
+    
+}
+.navbar1{
+    border-radius: 15px;
+}
+.box-part2{
+    width: 45%;
+    height: 150px;
+    border-radius: 15px;
+    background-color: #191919;
+}
+.iqon i{
+    font-size: 25px;
+    
+}
+.resume-education i{
+    width: 45px;
+    font-size: 20px;
+}
+.input1{
+    width: 48%;
+    height: 60px;
+    border-radius: 15px;
+    background-color: #1e1e1f;
+
+}
+.input2{
+    width: 97%;
+    height: 120px;
+    border-radius: 15px;
+    margin-top: 20px;
+    background-color: #1e1e1f;
+}
+.input3{
+   margin-left: 72%;
+   margin-top: 20px;
+   font-size: 20px;
+   border-radius: 15px;
+   border-top: 3px solid gray;
+   width: 25%;
+   background-color: #0e0e0e;
+}
+.input3:hover{
+    box-shadow: 3px 5px 7px gold;
+    transform: scale(1.1);
+    transition: all 0.5s;
+}
+.box-port{
+    width: 30%;
+    height: 250px;
+    border-radius: 15px;
+}
+.box-port img{
+    width: 100%;
+    height:200px ;
+    border-radius: 15px;
+    transition: all 0.5s ease-in-out;
+}
+
+.box-port img:hover{
+    transform: scale(1.2);
+    opacity: 0.9;
+    
+
+}
+.box-port a{
+    text-decoration: none;
+}
